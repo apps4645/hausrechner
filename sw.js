@@ -1,5 +1,5 @@
 // Holt immer zuerst die neueste Fassung, ohne Netz die gespeicherte.
-const C='hausrechner-3.4';
+const C='hausrechner-3.5';
 const F=['./','index.html','manifest.webmanifest','icons/icon-192.png','fonts/instrument-sans-latin.woff2','fonts/outfit-latin.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('hausrechner-')&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
