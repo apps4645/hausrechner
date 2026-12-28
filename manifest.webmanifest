@@ -4,9 +4,13 @@
   "lang": "de",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#4355f0",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#15151b",
+  "theme_color": "#15151b",
   "icons": [
     {
       "src": "icons/icon-192.png",
